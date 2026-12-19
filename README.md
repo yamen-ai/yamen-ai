@@ -90,7 +90,9 @@ I'm interested in early-career opportunities in:
 Based in Germany 🇩🇪
 
 -LinkedIn: www.linkedin.com/in/yamen-alyan-9bbb31275
+
 -Email address: yamenalyan98@gmail.com
+
 -GitHub: https://github.com/yamen-ai
 
 ---
